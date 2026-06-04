@@ -16,6 +16,7 @@ A clean, minimal custom icon pack for Android launchers (Nova Launcher, Apex, et
 4. Select **"Minimal Icon Pack"**
 
 ## Structure
+```
 res/
 ├── drawable/
 │   ├── ic_whatsapp.xml
@@ -25,6 +26,8 @@ res/
 └── xml/
 └── icon_pack.xml     ← Main icon mapping file
 
+```
+
 ## Adding More Icons
 
 To add new icons:
@@ -32,12 +35,13 @@ To add new icons:
 2. Add a line in `res/xml/icon_pack.xml`:
 
 ```xml
-<item component="ComponentInfo{com.your.app/your.Activity}" drawable="your_icon_name" />
+<item component="ComponentInfo{com.your.app/your.Activity}" 
+    drawable="your_icon_name" />
 
 ```
 Supported Launchers
 
-Nova Launcher
-Apex Launcher
-GO Launcher
-ADW Launcher
+- Nova Launcher
+- Apex Launcher
+- GO Launcher
+- ADW Launcher
