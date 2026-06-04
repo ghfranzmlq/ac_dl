@@ -3,9 +3,16 @@
     <iconback img="iconback" />
     <iconmask img="iconmask" />
     <iconupon img="iconupon" />
+    <scale factor="1.0" />
 
-    <!-- Example icon mapping -->
-    <item component="ComponentInfo{com.whatsapp/com.whatsapp.HomeActivity}" drawable="whatsapp" />
-    <item component="ComponentInfo{com.instagram.android/com.instagram.mainactivity.MainActivity}" drawable="instagram" />
-    <!-- Add more as needed -->
+    <!-- More aggressive mappings -->
+    <item component="ComponentInfo{com.whatsapp/com.whatsapp.HomeActivity}" drawable="ic_whatsapp" />
+    <item component="ComponentInfo{com.whatsapp/*}" drawable="ic_whatsapp" />
+
+    <item component="ComponentInfo{com.instagram.android/*}" drawable="ic_instagram" />
+
+    <item component="ComponentInfo{com.android.settings/*}" drawable="ic_settings" />
+
+    <item component="ComponentInfo{com.android.dialer/*}" drawable="ic_phone" />
+    <item component="ComponentInfo{com.google.android.dialer/*}" drawable="ic_phone" />
 </resources>

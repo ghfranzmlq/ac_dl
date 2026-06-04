@@ -5,11 +5,11 @@ import androidx.activity.ComponentActivity
 
 
 
-class IconPack : ComponentActivity() {
+class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
-
-
+        // No UI needed for icon pack
+        finish() // Immediately close if somehow launched
     }
 }
 
