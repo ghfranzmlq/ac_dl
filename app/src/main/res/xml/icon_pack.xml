@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <iconback img="iconback" />
+    <iconmask img="iconmask" />
+    <iconupon img="iconupon" />
+
+    <!-- Example icon mapping -->
+    <item component="ComponentInfo{com.whatsapp/com.whatsapp.HomeActivity}" drawable="whatsapp" />
+    <item component="ComponentInfo{com.instagram.android/com.instagram.mainactivity.MainActivity}" drawable="instagram" />
+    <!-- Add more as needed -->
+</resources>
